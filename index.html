@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Gibi, leitor de quadrinhos</title>
-<meta name="claude:search" content="Site de download do Gibi, um leitor de quadrinhos em português para Windows. Mostra telas do programa, uma demonstração da leitura quadro a quadro que dá para testar na página, os formatos aceitos, os atalhos e como instalar. Visual de revista em quadrinhos em vermelho, amarelo e preto. Também: leitor de CBR e CBZ, comic reader.">
-<meta name="description" content="Leitor de quadrinhos grátis e em português. Abre CBZ, CBR, PDF e outros, lê quadro a quadro e lembra onde você parou.">
+<meta name="claude:search" content="Site de download do Gibi, um leitor de quadrinhos em português para Windows e Android. Mostra telas do programa, uma demonstração da leitura quadro a quadro que dá para testar na página, os formatos aceitos, os atalhos e como instalar. Visual de revista em quadrinhos em vermelho, amarelo e preto. Também: leitor de CBR e CBZ, comic reader.">
+<meta name="description" content="Leitor de quadrinhos para Windows e Android, grátis e em português. Abre CBZ, CBR, PDF e outros, lê quadro a quadro e lembra onde você parou.">
 <meta property="og:title" content="Gibi, leitor de quadrinhos">
 <meta property="og:description" content="Abre CBZ, CBR, PDF e outros, lê quadro a quadro e lembra onde você parou.">
 <meta property="og:image" content="https://joaogritz.github.io/gibi/img/og.jpg">
@@ -17,7 +17,7 @@
 <header class="topo">
   <nav aria-label="Principal">
     <a class="logo" href="#inicio" aria-label="Gibi, início"><svg viewBox="96 74 330 380" aria-hidden="true"><path d="M333 156 A120 120 0 1 0 380 256 H286" stroke="currentColor" stroke-width="80" fill="none"/><path d="M150 300 L112 446 L268 362 Z" fill="currentColor"/></svg><span>ibi</span></a>
-    <a href="#leitura">Leitura</a><a href="#estante">Estante</a><a href="#atalhos">Atalhos</a><a class="btn mini" href="#baixar">Baixar</a>
+    <a href="#leitura">Leitura</a><a href="#estante">Estante</a><a href="#celular">Celular</a><a href="#atalhos">Atalhos</a><a class="btn mini" href="#baixar">Baixar</a>
   </nav>
 </header>
 
@@ -28,9 +28,9 @@
     <p>O Gibi abre CBZ, CBR, PDF e pastas de imagens, monta a estante com as capas e lembra o quadro em que você parou. É grátis, em português, sem conta e sem anúncio.</p>
     <div class="acoes">
       <a class="btn" href="baixar/Gibi-instalador.exe" download>Baixar para Windows</a>
-      <!--APK-HERO--><a class="btn claro" href="#celular">Android, em breve</a><!--/APK-HERO-->
+      <a class="btn claro" href="baixar/Gibi.apk" download>Baixar para Android</a>
     </div>
-    <small>Versão <!--V-->1.2.1<!--/V--> · 6 MB · Windows de 64 bits</small>
+    <small>Versão 1.2.1 · Windows de 64 bits, 6 MB · Android 8 ou mais novo, 9 MB</small>
   </div>
   <figure class="janela"><div class="barra" aria-hidden="true"><img src="icone.svg" alt="">Gibi<i></i><i></i><i></i></div><img src="img/estante.webp" width="1600" height="1000" alt="Estante do Gibi, com a faixa Você parou aqui mostrando a capa, a página 8 de 11 e o quadro onde a leitura parou"></figure>
 </section>
@@ -78,8 +78,27 @@
   <div class="formatos"><h2>O que ele abre</h2><p><span>CBZ</span> <span>CBR</span> <span>CB7</span> <span>CBT</span> <span>PDF</span> <span>ZIP</span> <span>RAR</span> <span>7z</span> <span>Pastas de imagens</span></p></div>
 </section>
 
+<section class="celular" id="celular">
+  <div class="txt">
+    <h2>A mesma leitura, na mão</h2>
+    <p>O Gibi para Android acha sozinho as pastas com quadrinhos e abre os mesmos formatos do PC.</p>
+    <ul>
+      <li><b>Deslize</b> para virar a página.</li>
+      <li><b>Pinça ou toque duplo</b> para dar zoom.</li>
+      <li><b>Botões de volume</b> também viram a página, se você quiser.</li>
+      <li><b>Toque longo na capa</b> para abrir o menu da edição.</li>
+    </ul>
+    <p>Quadro a quadro, página dupla, contínuo e mangá também estão lá. O app não pede permissão de internet.</p>
+  </div>
+  <div class="fones">
+    <img src="img/cel-estante.webp" loading="lazy" width="720" height="1560" alt="Estante do Gibi no celular, com a faixa Você parou aqui">
+    <img src="img/cel-quadro.webp" loading="lazy" width="720" height="1560" alt="Leitura quadro a quadro no celular, com um quadro iluminado">
+    <img src="img/cel-pagina.webp" loading="lazy" width="720" height="1560" alt="Página no celular com os modos de leitura e a barra de páginas">
+  </div>
+</section>
+
 <section class="atalhos" id="atalhos">
-  <h2>Tudo no teclado</h2>
+  <h2>No PC, tudo pelo teclado</h2>
   <dl>
     <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Trocar de página ou de quadro</dd></div>
     <div><dt><kbd>Scroll</kbd></dt><dd>Zoom onde o mouse está</dd></div>
@@ -107,21 +126,26 @@
         <li>Escolha a pasta dos seus quadrinhos e comece a ler.</li>
       </ol>
     </article>
-    <!--APK--><article class="depois" id="celular">
+    <article>
       <h3>Android</h3>
-      <p class="cap">Em breve</p>
-      <p>A versão para celular está sendo feita. O APK vai aparecer aqui para baixar.</p>
-    </article><!--/APK-->
+      <a class="btn" href="baixar/Gibi.apk" download>Baixar o APK</a>
+      <small>Versão 1.2.1, 9 MB, Android 8 ou mais novo</small>
+      <ol>
+        <li>Abra este site no celular e toque em <b>Baixar o APK</b>.</li>
+        <li>Abra o arquivo. O Android pede para permitir a instalação por essa fonte, porque o Gibi não está na Play Store.</li>
+        <li>Na primeira vez, libere o <b>Acesso a todos os arquivos</b>. É com ele que o Gibi encontra seus quadrinhos.</li>
+      </ol>
+    </article>
   </div>
 </section>
 
 <section class="duvidas">
   <h2>Perguntas</h2>
   <div>
-    <details open><summary>O Gibi vem com quadrinhos?</summary><p>Não. Ele abre os arquivos que você já tem no computador.</p></details>
-    <details><summary>Precisa de internet?</summary><p>Para ler, não. Na instalação, só se o seu Windows não tiver o WebView2, um componente da Microsoft que já vem no Windows 11. Nesse caso o instalador baixa sozinho.</p></details>
+    <details open><summary>O Gibi vem com quadrinhos?</summary><p>Não. Ele abre os arquivos que você já tem no computador ou no celular.</p></details>
+    <details><summary>Precisa de internet?</summary><p>Para ler, não. No Windows, a instalação só usa a internet se o computador não tiver o WebView2, um componente da Microsoft que já vem no Windows 11. Nesse caso o instalador baixa sozinho.</p></details>
     <details><summary>O que são CBZ e CBR?</summary><p>São as páginas de um quadrinho em imagens, juntas em um arquivo ZIP ou RAR com outro nome. O Gibi reconhece o formato pelo conteúdo, então abre mesmo quando a extensão está trocada.</p></details>
-    <details><summary>Como atualizo?</summary><p>Baixe o instalador novo e instale por cima. A estante e o progresso continuam.</p></details>
+    <details><summary>Como atualizo?</summary><p>Baixe a versão nova e instale por cima. A estante e o progresso continuam.</p></details>
   </div>
 </section>
 </main>
