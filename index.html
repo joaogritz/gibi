@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gibi, leitor de quadrinhos</title>
+<meta name="claude:search" content="Site de download do Gibi, um leitor de quadrinhos em português para Windows. Mostra telas do programa, uma demonstração da leitura quadro a quadro que dá para testar na página, os formatos aceitos, os atalhos e como instalar. Visual de revista em quadrinhos em vermelho, amarelo e preto. Também: leitor de CBR e CBZ, comic reader.">
+<meta name="description" content="Leitor de quadrinhos grátis e em português. Abre CBZ, CBR, PDF e outros, lê quadro a quadro e lembra onde você parou.">
+<meta property="og:title" content="Gibi, leitor de quadrinhos">
+<meta property="og:description" content="Abre CBZ, CBR, PDF e outros, lê quadro a quadro e lembra onde você parou.">
+<meta property="og:image" content="https://joaogritz.github.io/gibi/img/og.jpg">
+<meta name="theme-color" content="#d3202a">
+<link rel="icon" href="icone.svg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <nav aria-label="Principal">
+    <a class="logo" href="#inicio" aria-label="Gibi, início"><svg viewBox="96 74 330 380" aria-hidden="true"><path d="M333 156 A120 120 0 1 0 380 256 H286" stroke="currentColor" stroke-width="80" fill="none"/><path d="M150 300 L112 446 L268 362 Z" fill="currentColor"/></svg><span>ibi</span></a>
+    <a href="#leitura">Leitura</a><a href="#estante">Estante</a><a href="#atalhos">Atalhos</a><a class="btn mini" href="#baixar">Baixar</a>
+  </nav>
+</header>
+
+<main>
+<section class="capa" id="inicio">
+  <div class="fala">
+    <h1>Um leitor para os quadrinhos que você já tem</h1>
+    <p>O Gibi abre CBZ, CBR, PDF e pastas de imagens, monta a estante com as capas e lembra o quadro em que você parou. É grátis, em português, sem conta e sem anúncio.</p>
+    <div class="acoes">
+      <a class="btn" href="baixar/Gibi-instalador.exe" download>Baixar para Windows</a>
+      <!--APK-HERO--><a class="btn claro" href="#celular">Android, em breve</a><!--/APK-HERO-->
+    </div>
+    <small>Versão <!--V-->1.2.1<!--/V--> · 6 MB · Windows de 64 bits</small>
+  </div>
+  <figure class="janela"><div class="barra" aria-hidden="true"><img src="icone.svg" alt="">Gibi<i></i><i></i><i></i></div><img src="img/estante.webp" width="1600" height="1000" alt="Estante do Gibi, com a faixa Você parou aqui mostrando a capa, a página 8 de 11 e o quadro onde a leitura parou"></figure>
+</section>
+
+<section class="demo" id="leitura">
+  <div class="txt">
+    <h2>Quadro a quadro, só com as setas</h2>
+    <p>O Gibi acha os quadros da página sozinho e leva a câmera de um para o outro, na ordem de leitura.</p>
+    <p>Teste aqui: clique nos lados da imagem ou use os botões.</p>
+    <div class="ctrl"><button id="ant" aria-label="Quadro anterior">←</button><output id="onde" aria-live="polite">Página inteira</output><button id="prox" aria-label="Próximo quadro">→</button></div>
+    <p class="obs">Em páginas com arte até a borda, a detecção pode errar. Aí é só voltar para a página inteira com a tecla 1.</p>
+  </div>
+  <div class="palco" id="palco" tabindex="0" role="group" aria-label="Demonstração do modo quadro a quadro. Use as setas para trocar de quadro."><div id="folha"><img src="img/demo.webp" alt="Página de Pepper &amp; Carrot com cinco quadros: Pepper e o gato Carrot escrevem convites, e três bruxas os recebem"><i id="luz"></i></div></div>
+</section>
+
+<section class="modos">
+  <h2>Do jeito que a página pede</h2>
+  <div class="pagina">
+    <figure class="q1"><img src="img/zoom.webp" loading="lazy" width="1600" height="1000" alt="Página ampliada no Gibi, com três quadros ocupando a tela"><figcaption>O scroll do mouse dá zoom no ponto onde ele está. As setas trocam de página.</figcaption></figure>
+    <figure class="q2"><img src="img/dupla.webp" loading="lazy" width="1600" height="1000" alt="Duas páginas lado a lado no Gibi"><figcaption>Página dupla, com a capa sozinha e as páginas largas inteiras.</figcaption></figure>
+    <figure class="q3"><img src="img/continuo.webp" loading="lazy" width="1600" height="1000" alt="Modo contínuo do Gibi, com as páginas em uma tira vertical"><figcaption>Contínuo, para rolar. Webtoons já abrem assim.</figcaption></figure>
+    <div class="q4"><p class="manga" aria-hidden="true">←</p><h3>Mangá</h3><p>Uma tecla inverte o sentido, da direita para a esquerda. O Gibi guarda a escolha para a série inteira.</p></div>
+  </div>
+</section>
+
+<section class="estante" id="estante">
+  <figure><img src="img/grade.webp" loading="lazy" width="1600" height="1000" alt="Todas as edições na estante, com barra de progresso nas capas e carimbo Lido nas terminadas"></figure>
+  <div class="txt">
+    <h2>A estante se arruma sozinha</h2>
+    <p>Escolha a pasta uma vez. As edições aparecem com capa, separadas por série e em ordem.</p>
+    <ul>
+      <li><b>Você parou aqui.</b> A última leitura fica no topo, com o quadro exato onde você fechou.</li>
+      <li><b>Carimbo de lido.</b> Terminou uma edição, a próxima da série entra na fila.</li>
+      <li><b>Busca, favoritos e não lidos.</b> Para achar logo o que ler hoje.</li>
+      <li><b>Seus arquivos ficam como estão.</b> O Gibi só lê, nunca move nem altera nada na pasta.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="extras">
+  <div class="dupla">
+    <figure><img src="img/paginas.webp" loading="lazy" width="1600" height="1000" alt="Painel com miniaturas de todas as páginas e uma página marcada"><figcaption><b>Todas as páginas à vista.</b> Pule para qualquer uma e marque as que quiser rever.</figcaption></figure>
+    <figure><img src="img/ajustes.webp" loading="lazy" width="1600" height="1000" alt="Painel de ajustes com zoom, tamanho, sentido de leitura, fundo, brilho e contraste"><figcaption><b>Ajustes de imagem.</b> Brilho, contraste, tom de papel antigo, cor do fundo e corte das margens vazias.</figcaption></figure>
+  </div>
+  <div class="formatos"><h2>O que ele abre</h2><p><span>CBZ</span> <span>CBR</span> <span>CB7</span> <span>CBT</span> <span>PDF</span> <span>ZIP</span> <span>RAR</span> <span>7z</span> <span>Pastas de imagens</span></p></div>
+</section>
+
+<section class="atalhos" id="atalhos">
+  <h2>Tudo no teclado</h2>
+  <dl>
+    <div><dt><kbd>←</kbd><kbd>→</kbd></dt><dd>Trocar de página ou de quadro</dd></div>
+    <div><dt><kbd>Scroll</kbd></dt><dd>Zoom onde o mouse está</dd></div>
+    <div><dt><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></dt><dd>Página, dupla, quadro a quadro, contínuo</dd></div>
+    <div><dt><kbd>F</kbd></dt><dd>Tela cheia</dd></div>
+    <div><dt><kbd>M</kbd></dt><dd>Sentido mangá</dd></div>
+    <div><dt><kbd>C</kbd></dt><dd>Cortar as margens</dd></div>
+    <div><dt><kbd>B</kbd></dt><dd>Marcar a página</dd></div>
+    <div><dt><kbd>T</kbd></dt><dd>Ver todas as páginas</dd></div>
+    <div><dt><kbd>N</kbd><kbd>P</kbd></dt><dd>Próxima edição e anterior</dd></div>
+    <div><dt><kbd>H</kbd></dt><dd>Lista completa dentro do Gibi</dd></div>
+  </dl>
+</section>
+
+<section class="baixar" id="baixar">
+  <h2>Baixar o Gibi</h2>
+  <div class="dois">
+    <article>
+      <h3>Windows</h3>
+      <a class="btn" href="baixar/Gibi-instalador.exe" download>Baixar o instalador</a>
+      <small>Versão 1.2.1, 6 MB, 64 bits</small>
+      <ol>
+        <li>Abra o arquivo <b>Gibi-instalador.exe</b>.</li>
+        <li>Se o Windows mostrar um aviso azul, clique em <b>Mais informações</b> e em <b>Executar assim mesmo</b>. Ele aparece porque o instalador ainda não tem assinatura digital paga.</li>
+        <li>Escolha a pasta dos seus quadrinhos e comece a ler.</li>
+      </ol>
+    </article>
+    <!--APK--><article class="depois" id="celular">
+      <h3>Android</h3>
+      <p class="cap">Em breve</p>
+      <p>A versão para celular está sendo feita. O APK vai aparecer aqui para baixar.</p>
+    </article><!--/APK-->
+  </div>
+</section>
+
+<section class="duvidas">
+  <h2>Perguntas</h2>
+  <div>
+    <details open><summary>O Gibi vem com quadrinhos?</summary><p>Não. Ele abre os arquivos que você já tem no computador.</p></details>
+    <details><summary>Precisa de internet?</summary><p>Para ler, não. Na instalação, só se o seu Windows não tiver o WebView2, um componente da Microsoft que já vem no Windows 11. Nesse caso o instalador baixa sozinho.</p></details>
+    <details><summary>O que são CBZ e CBR?</summary><p>São as páginas de um quadrinho em imagens, juntas em um arquivo ZIP ou RAR com outro nome. O Gibi reconhece o formato pelo conteúdo, então abre mesmo quando a extensão está trocada.</p></details>
+    <details><summary>Como atualizo?</summary><p>Baixe o instalador novo e instale por cima. A estante e o progresso continuam.</p></details>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a class="logo" href="#inicio" aria-label="Voltar ao início"><svg viewBox="96 74 330 380" aria-hidden="true"><path d="M333 156 A120 120 0 1 0 380 256 H286" stroke="currentColor" stroke-width="80" fill="none"/><path d="M150 300 L112 446 L268 362 Z" fill="currentColor"/></svg><span>ibi</span></a>
+  <p>Os quadrinhos nas telas são <a href="https://www.peppercarrot.com">Pepper &amp; Carrot</a>, de David Revoy, com tradução de Frederico Batista e Alexandre E. Almeida, sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>. As capas foram montadas para estas telas com a arte original. O autor não tem ligação com o Gibi.</p>
+</footer>
+<script src="demo.js"></script>
+</body>
+</html>
