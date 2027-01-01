@@ -1,0 +1,19 @@
+name: Testa o pacote da Microsoft Store
+on: { push: { branches: [teste-loja] } }
+permissions: { contents: write }
+jobs:
+  teste:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir res; ./empacotar.ps1 pacote res/MeuGibi.msix *>&1 | Tee-Object res/pacote.txt
+        shell: powershell
+      - run: ./testar.ps1 res/MeuGibi.msix teste.cbz res
+        shell: powershell
+        timeout-minutes: 15
+      - if: always()
+        shell: bash
+        run: |
+          git config user.name github-actions; git config user.email github-actions@github.com
+          git checkout --orphan teste-loja-resultado; git rm -rq --cached .; git add -f res; git commit -qm "Resultado do teste"; git push -f origin teste-loja-resultado
