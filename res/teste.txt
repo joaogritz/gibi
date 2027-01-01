@@ -1,0 +1,66 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20270101193032
+Username: runnervm8z2it\runneradmin
+RunAs User: runnervm8z2it\runneradmin
+Configuration Name: 
+Machine: runnervm8z2it (Microsoft Windows NT 10.0.26100.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.EXE -command . 'D:\a\_temp\8b97253e-a2ff-4349-93be-95909a3b3079.ps1'
+Process ID: 3444
+PSVersion: 5.1.26100.34029
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.34029
+BuildVersion: 10.0.26100.34029
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+
+
+Name              : Splashyy.MeuGibi
+Version           : 1.2.1.0
+PackageFamilyName : Splashyy.MeuGibi_dnw4sq7w86mm4
+Status            : Ok
+SignatureKind     : Developer
+InstallLocation   : C:\Program Files\WindowsApps\Splashyy.MeuGibi_1.2.1.0_x64__dnw4sq7w86mm4
+
+
+
+familia confere: True
+aberto pelo menu:
+
+
+Id              : 2276
+MainWindowTitle : Gibi
+Path            : C:\Program Files\WindowsApps\Splashyy.MeuGibi_1.2.1.0_x64__dnw4sq7w86mm4\gibi.exe
+aberto pelo arquivo:
+
+
+Id              : 1656
+MainWindowTitle : Pepper & Carrot #8 · A Festa de Aniversário da Pepper · Gibi
+Path            : C:\Program Files\WindowsApps\Splashyy.MeuGibi_1.2.1.0_x64__dnw4sq7w86mm4\gibi.exe
+dados gravados:
+C:\Users\runneradmin\AppData\Local\Packages\Splashyy.MeuGibi_dnw4sq7w86mm4\LocalCache\Local\br.gibi.leitor\gibi\covers\5a64394ecde15a1e.jpg
+C:\Users\runneradmin\AppData\Local\Packages\Splashyy.MeuGibi_dnw4sq7w86mm4\LocalCache\Roaming\br.gibi.leitor\biblioteca.json
+    Task DPIAwarenessValidation execution result was success.
+    Task Blocked executables execution result was success.
+    Beginning execution of task Enterprise Features.
+    Beginning execution of task Private code signing.
+    Task Enterprise Features execution result was success.
+    Task Private code signing execution result was success.
+    Beginning execution of task Decompress app files.
+    Beginning execution of task Extract files from package.
+    Task Decompress app files execution result was success.
+    Task Extract files from package execution result was success.
+    Beginning execution of task Performs app package deployment/cleanup in the IDE scenario..
+    Beginning execution of task Modify status of the TAEF service.
+    Task Modify status of the TAEF service execution result was success.
+    Task Performs app package deployment/cleanup in the IDE scenario. execution result was success.
+Windows App Certification Kit has finished testing your app. Please verify the results generated at D:\a\gibi\gibi\res\certificacao.xml before submitting your app to the Microsoft Store.
+removido: True
+**********************
+Windows PowerShell transcript end
+End time: 20270101193200
+**********************
